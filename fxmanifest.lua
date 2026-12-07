@@ -5,7 +5,7 @@ lua54 'yes'
 name 'XS-Racing'
 author 'XyraL'
 description 'Street and official racing for Qbox and QBCore. Tracks you build in game, sprint, circuit and drag races, buy-ins, ranked seasons and crews.'
-version '1.0.0'
+version '1.0.1'
 
 dependencies {
     'ox_lib',

@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.0.1] — 2026-12-07
+
+- Police alerts work even if your dispatch starts later
+
+Replace everything except your config.lua. No SQL to run.
+
 ## [1.0.0] — 2026-11-01
 
 The first release.
